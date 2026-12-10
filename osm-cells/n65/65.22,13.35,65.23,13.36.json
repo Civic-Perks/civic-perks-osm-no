@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":65.22,"west":13.35,"north":65.23,"east":13.36},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6372389396",65.22202,13.35945,"Kappfjelli","highway/bus_stop"],["way/1304519334",65.22595,13.35339,"","amenity/parking"]]}

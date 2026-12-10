@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":64.49,"west":11.93,"north":64.5,"east":11.94},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6061407363",64.49331,11.93464,"Circle K Overhalla","amenity/fuel"],["way/198655531",64.49459,11.93652,"Namsosbanen","historic/railway"]]}

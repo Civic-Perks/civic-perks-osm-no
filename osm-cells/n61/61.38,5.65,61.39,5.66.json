@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":61.38,"west":5.65,"north":61.39,"east":5.66},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9965481900",61.38235,5.65463,"Kvamsvegen","highway/bus_stop"],["way/844095092",61.38265,5.65413,"Kvamselva kraftverk","building/industrial"]]}

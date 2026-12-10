@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":69.08,"west":15.64,"north":69.09,"east":15.65},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7474243038",69.08872,15.64876,"","amenity/parking"],["node/7546892268",69.08912,15.64979,"Middagsfjellet","highway/bus_stop"]]}

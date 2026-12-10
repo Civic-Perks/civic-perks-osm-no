@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.25,"west":10.47,"north":60.26,"east":10.48},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/368907310",60.25284,10.47297,"","man_made/cutline"],["node/1289290633",60.25755,10.47627,"Gullentorget","highway/bus_stop"]]}

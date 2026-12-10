@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.38,"west":5.65,"north":60.39,"east":5.66},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6373681629",60.38141,5.65991,"Haugen","highway/bus_stop"],["way/495193796",60.38813,5.65675,"","military/bunker"]]}

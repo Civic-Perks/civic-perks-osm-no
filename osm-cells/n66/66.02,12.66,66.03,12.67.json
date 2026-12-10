@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":66.02,"west":12.66,"north":66.03,"east":12.67},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1576174643",66.02308,12.66807,"","amenity/parking"],["node/6372380287",66.0232,12.66719,"Horvnes","highway/bus_stop"]]}

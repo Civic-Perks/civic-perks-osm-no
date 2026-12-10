@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":65.16,"west":12.01,"north":65.17,"east":12.02},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4321055291",65.16236,12.01851,"","amenity/parking"],["node/6372387915",65.16243,12.01849,"Kjellsand snuplass","highway/bus_stop"]]}

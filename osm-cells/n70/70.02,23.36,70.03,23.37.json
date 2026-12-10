@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":70.02,"west":23.36,"north":70.03,"east":23.37},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/484615449",70.02176,23.3628,"","amenity/parking"],["node/12047139852",70.0218,23.3628,"Russeluft","highway/bus_stop"]]}

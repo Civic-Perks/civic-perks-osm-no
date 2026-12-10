@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.8,"west":10.8,"north":60.81,"east":10.81},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10203232563",60.80232,10.80996,"Helset","highway/bus_stop"],["way/696904770",60.80241,10.8029,"","amenity/parking"]]}

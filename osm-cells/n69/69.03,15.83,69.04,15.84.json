@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":69.03,"west":15.83,"north":69.04,"east":15.84},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/163255740",69.03405,15.83601,"","amenity/parking"],["node/6372384973",69.03406,15.83605,"Arås","highway/bus_stop"]]}

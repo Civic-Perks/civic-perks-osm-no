@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":64.29,"west":10.55,"north":64.3,"east":10.56},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/11972161886",64.29019,10.55687,"","amenity/parking"],["node/7099988994",64.29122,10.55019,"Nordmeland","highway/bus_stop"]]}

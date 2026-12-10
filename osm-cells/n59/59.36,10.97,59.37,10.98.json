@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":59.36,"west":10.97,"north":59.37,"east":10.98},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/252902939",59.36708,10.97502,"","amenity/parking"],["node/6373481740",59.36758,10.97902,"Vestby Trøskenveien","highway/bus_stop"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.93,"west":5.02,"north":60.94,"east":5.03},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9673679468",60.93106,5.02949,"","amenity/post_box"],["node/6372517769",60.93142,5.02584,"Brandanger","highway/bus_stop"]]}

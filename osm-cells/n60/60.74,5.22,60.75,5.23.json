@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.74,"west":5.22,"north":60.75,"east":5.23},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/13812181485",60.74529,5.22559,"Privat","emergency/defibrillator"],["way/164436785",60.74651,5.22598,"","amenity/parking"]]}

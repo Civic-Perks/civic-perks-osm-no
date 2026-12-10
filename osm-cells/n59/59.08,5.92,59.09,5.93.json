@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":59.08,"west":5.92,"north":59.09,"east":5.93},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5555203252",59.08519,5.92132,"Nordmarka gjenvinningsstasjon","amenity/recycling"],["way/609262031",59.0891,5.92272,"","amenity/parking"]]}

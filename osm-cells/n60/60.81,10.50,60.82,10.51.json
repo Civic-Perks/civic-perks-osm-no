@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.81,"west":10.5,"north":60.82,"east":10.51},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9673680887",60.81375,10.5048,"","amenity/post_box"],["node/6372811535",60.81418,10.50991,"Alm","highway/bus_stop"]]}

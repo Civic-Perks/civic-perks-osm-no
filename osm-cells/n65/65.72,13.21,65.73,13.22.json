@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":65.72,"west":13.21,"north":65.73,"east":13.22},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9673684476",65.72874,13.2116,"","amenity/post_box"],["node/6372385375",65.72875,13.21158,"Stimoen","highway/bus_stop"]]}

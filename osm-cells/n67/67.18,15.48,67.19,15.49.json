@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":67.18,"west":15.48,"north":67.19,"east":15.49},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1547852616",67.18485,15.48676,"","amenity/parking"],["node/6372382897",67.18631,15.48606,"Grytvikmoen","highway/bus_stop"]]}

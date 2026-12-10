@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":62.47,"west":9.51,"north":62.48,"east":9.52},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3160212489",62.47225,9.51416,"","amenity/parking"],["way/310737010",62.47266,9.51739,"Åmotsdalen","landuse/meadow"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":69.73,"west":19.16,"north":69.74,"east":19.17},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9673685076",69.73915,19.16669,"","amenity/post_box"],["node/7099803856",69.73993,19.16343,"Vikavegen","highway/bus_stop"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":69.68,"west":30.45,"north":69.69,"east":30.46},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1040010955",69.68112,30.45308,"","amenity/parking"],["node/6372262455",69.68564,30.45705,"Storbukt Jarfjord","highway/bus_stop"]]}

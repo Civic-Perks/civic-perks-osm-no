@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":65.88,"west":13.22,"north":65.89,"east":13.23},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5890495589",65.88237,13.22298,"","public_transport/stop_position"],["node/3999482578",65.88242,13.22284,"Båthola","highway/bus_stop"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.82,"west":11.21,"north":60.83,"east":11.22},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/633210525",60.8228,11.21004,"","public_transport/platform"],["node/6372749860",60.82288,11.21016,"Ålstad","highway/bus_stop"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":70.28,"west":28.05,"north":70.29,"east":28.06},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/848424856",70.28065,28.05124,"","amenity/parking"],["node/6372261525",70.2822,28.05718,"Masjokdalen","highway/bus_stop"]]}

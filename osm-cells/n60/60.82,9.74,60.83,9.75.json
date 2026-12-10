@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.82,"west":9.74,"north":60.83,"east":9.75},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1136333208",60.82943,9.74985,"","public_transport/platform"],["node/1289178950",60.82955,9.74942,"Etna camping","highway/bus_stop"]]}

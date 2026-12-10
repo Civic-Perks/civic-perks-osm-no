@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":64.44,"west":12.34,"north":64.45,"east":12.35},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/11690124181",64.44333,12.3409,"Ekker barnehage","amenity/kindergarten"],["way/91855167",64.44609,12.34192,"Jerpen","landuse/residential"]]}

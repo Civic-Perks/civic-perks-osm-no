@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":65.82,"west":13.24,"north":65.83,"east":13.25},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/623779814",65.82829,13.24869,"","public_transport/platform"],["node/6372388824",65.82856,13.24851,"Andås","highway/bus_stop"]]}

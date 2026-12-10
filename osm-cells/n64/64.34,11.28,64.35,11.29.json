@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":64.34,"west":11.28,"north":64.35,"east":11.29},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4307918096",64.34003,11.28172,"","amenity/parking"],["node/7099994081",64.34007,11.28169,"Gryta","highway/bus_stop"]]}

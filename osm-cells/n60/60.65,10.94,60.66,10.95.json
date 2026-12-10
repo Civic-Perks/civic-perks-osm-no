@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.65,"west":10.94,"north":60.66,"east":10.95},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/705263786",60.65045,10.94114,"","amenity/parking"],["node/8365250070",60.65189,10.94311,"Haltbakk Express Skreia","amenity/fuel"]]}

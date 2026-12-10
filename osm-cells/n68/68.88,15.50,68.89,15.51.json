@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":68.88,"west":15.5,"north":68.89,"east":15.51},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/13812188584",68.88276,15.50054,"Vidar Nilssen","emergency/defibrillator"],["way/427505525",68.88595,15.50073,"","amenity/parking"]]}

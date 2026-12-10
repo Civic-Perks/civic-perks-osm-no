@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":62.33,"west":5.99,"north":62.34,"east":6},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/393527078",62.33435,5.99313,"","amenity/parking"],["node/10605499561",62.33862,5.99368,"Røyset","highway/bus_stop"]]}

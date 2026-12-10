@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.16,"west":10.22,"north":60.17,"east":10.23},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/540405981",60.16088,10.22961,"","amenity/parking"],["node/6372878991",60.16534,10.22893,"Ringen","highway/bus_stop"]]}
