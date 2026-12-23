@@ -1,0 +1,111 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "NO",
+  "name": "Norway"
+ },
+ "at": "2026-12-23T23:23:29Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 106117,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 10980,
+   "bytes": 899728,
+   "south": 54.3168,
+   "north": 59.0432
+  },
+  {
+   "file": "transport/stops/part-0002.json",
+   "count": 10159,
+   "bytes": 899767,
+   "south": 59.0433,
+   "north": 59.4899
+  },
+  {
+   "file": "transport/stops/part-0003.json",
+   "count": 9644,
+   "bytes": 899787,
+   "south": 59.4899,
+   "north": 59.8498
+  },
+  {
+   "file": "transport/stops/part-0004.json",
+   "count": 7927,
+   "bytes": 899779,
+   "south": 59.8498,
+   "north": 59.97
+  },
+  {
+   "file": "transport/stops/part-0005.json",
+   "count": 10220,
+   "bytes": 899791,
+   "south": 59.9699,
+   "north": 60.3732
+  },
+  {
+   "file": "transport/stops/part-0006.json",
+   "count": 10561,
+   "bytes": 899727,
+   "south": 60.3732,
+   "north": 60.8276
+  },
+  {
+   "file": "transport/stops/part-0007.json",
+   "count": 11174,
+   "bytes": 899784,
+   "south": 60.8275,
+   "north": 61.8232
+  },
+  {
+   "file": "transport/stops/part-0008.json",
+   "count": 10915,
+   "bytes": 899742,
+   "south": 61.8232,
+   "north": 63.2538
+  },
+  {
+   "file": "transport/stops/part-0009.json",
+   "count": 9194,
+   "bytes": 899750,
+   "south": 63.2537,
+   "north": 65.9683
+  },
+  {
+   "file": "transport/stops/part-0010.json",
+   "count": 10578,
+   "bytes": 899783,
+   "south": 65.9685,
+   "north": 69.5491
+  },
+  {
+   "file": "transport/stops/part-0011.json",
+   "count": 4765,
+   "bytes": 418923,
+   "south": 69.549,
+   "north": 78.9154
+  }
+ ],
+ "bytes": 9416561,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 2119,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 1831,
+    "bytes": 899894
+   },
+   {
+    "file": "transport/routes/part-0002.json",
+    "count": 288,
+    "bytes": 115836
+   }
+  ],
+  "bytes": 1015730,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}

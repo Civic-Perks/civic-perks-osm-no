@@ -4,8 +4,9 @@ The named places and the cities of **Norway** (NO), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 697,514 places in 53 part(s) of this repository
-- 218,151 cities, towns, villages and hamlets in 17 file(s) under `cities/`
+- 697,957 places in 53 part(s) of this repository
+- 218,166 cities, towns, villages and hamlets in 17 file(s) under `cities/`
+- 106,117 transport stops and 2,119 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **20 cities**, **132 towns** and 217,999 smaller settlements, 218,151 rows in all:
+The cities and towns this repository names — **20 cities**, **132 towns** and 218,014 smaller settlements, 218,166 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
